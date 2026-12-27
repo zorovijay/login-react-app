@@ -19,7 +19,7 @@ function App() {
 
     function check() {
         setfail("")
-        var logindetails = axios.post("http://localhost:5000/login", { "username": user, "password": pass })
+        var logindetails = axios.post("/api/login", { "username": user, "password": pass })
         logindetails.then(function (data) {
             if (data.data === true) {
                 navigate("/dashboard")

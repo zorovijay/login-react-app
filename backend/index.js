@@ -10,7 +10,7 @@ var password="12345"
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
 
-app.post("/login",function(req,res){
+app.post("/api/login",function(req,res){
     if(req.body.username===username && req.body.password===password){
         res.send(true)
     }else{
